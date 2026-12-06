@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form class="calc" id="calc" autocomplete="off" aria-label="Calculator">
+  <div class="brand"><span>Pocket Calc</span><span>MITAOE</span></div>
+  <div class="screen">
+    <output class="history" id="history" for="display" aria-live="off"></output>
+    <input id="display" type="text" value="0" readonly inputmode="none" aria-label="Display" aria-live="polite">
+  </div>
+  <fieldset class="keys">
+    <button type="button" class="fn" data-action="ac" aria-label="All clear">AC</button>
+    <button type="button" class="fn" data-action="c" aria-label="Clear entry">C</button>
+    <button type="button" class="fn" data-action="percent" aria-label="Percent">%</button>
+    <button type="button" class="op" data-op="/" aria-label="Divide">÷</button>
+
+    <button type="button" data-num="7">7</button>
+    <button type="button" data-num="8">8</button>
+    <button type="button" data-num="9">9</button>
+    <button type="button" class="op" data-op="*" aria-label="Multiply">×</button>
+
+    <button type="button" data-num="4">4</button>
+    <button type="button" data-num="5">5</button>
+    <button type="button" data-num="6">6</button>
+    <button type="button" class="op" data-op="-" aria-label="Subtract">−</button>
+
+    <button type="button" data-num="1">1</button>
+    <button type="button" data-num="2">2</button>
+    <button type="button" data-num="3">3</button>
+    <button type="button" class="op" data-op="+" aria-label="Add">+</button>
+
+    <button type="button" data-num="0">0</button>
+    <button type="button" data-action="dot" aria-label="Decimal point">.</button>
+    <button type="button" class="fn" data-action="back" aria-label="Backspace">⌫</button>
+    <button type="submit" class="eq" data-action="equals" aria-label="Equals">=</button>
+  </fieldset>
+  <p class="hint">Keyboard: 0–9 . + − * / % Enter Backspace Esc</p>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
